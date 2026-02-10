@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+}
+
+p {
+    margin: 0;
+    padding: 20px;
+    font-size: 4px;
+    line-height: 4px;
+    text-align: justify;
+    width: 100%;
+    height: 100vh;
+    background: url('./babe.jpg') no-repeat center;
+    background-size: contain;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    box-sizing: border-box;
+    filter: grayscale(1);
+}
